@@ -1,0 +1,164 @@
+body{
+ background: rgb(222, 239, 241);
+padding: 50px;
+
+}
+*{
+
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+}
+.container{
+    width:80%;
+    margin: auto;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+     box-shadow:0 15px 40px rgba(0,0,0,.15);
+}
+  
+
+nav{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+padding: 22px 45px;
+
+}
+
+nav ul{
+  display:flex;
+  gap:30px;
+  list-style: none;
+}
+nav button{
+    background:rgb(25, 57, 116) ;
+    color:white;
+}
+button{
+   
+  border-radius: 30px;
+  padding: 20px 30px;
+  cursor: pointer;
+  border:none;
+  
+}
+.content{
+ height:500px;
+ 
+
+    background:
+    linear-gradient(rgba(94, 122, 148, 0.534)),
+    url("image.png");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+
+}
+.content-bk h1{
+    font-size: 50px;
+    color: aliceblue;
+
+}
+.content-bk p{
+    margin: 20px;
+   font-size: 25px;
+}
+.layer1{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    min-height:400px;
+}
+
+.txt-box{
+    padding:70px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.txt-box h1{
+    font-size:30px;
+    margin-bottom:4px;
+}
+
+
+.txt-box button{
+    background: rgb(56, 52, 110);
+    width:180px;
+    padding:15px;
+    border:none;
+    justify-content: center;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+.imgs{
+   background:url("chair.png");
+   position: absolute;
+   right:150px;
+    background-size:cover;
+    background-position:center;
+    width: 230px;
+   
+    height:200px;
+    
+}
+.img2{
+    background:url("fur.png");
+    width: 250px;
+    height: 200px;
+    background-size: cover;
+}
+
+.txt2{
+    position: absolute;
+    right: 150px;
+   top:150%;
+   text-align: center;
+   padding: 30px;
+   justify-content: center;
+
+}
+.h2{
+    font-size: 50px;
+}
+button{
+    background: rgba(105, 156, 131, 0.829);
+}
+.banner{
+   height: 400px;
+   background: 
+   linear-gradient(rgba(98, 98, 150, 0.192)),
+   url("chair2.png");
+   background-size: cover;
+   background-position: center;
+display: flex;
+justify-content: center;
+text-align: center;
+align-items: center;
+}
+.txt3 h1{
+    font-size: 30px;
+    color: beige;
+}
+button{
+    background-color:rgb(177, 214, 26) ;
+}
+footer{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:30px;
+    padding: 40px;
+}
+.new{
+    font-size: large;
+    font-style: italic;
+}
